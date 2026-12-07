@@ -1,0 +1,103 @@
+{
+  "question": "Is the member enquiry AI pilot ready for a wider launch? What conditions are still outstanding?",
+  "answer": "The member enquiry AI pilot is not yet ready for a wider launch. The board approved the pilot in August 2026 subject to three conditions: member data must be stored and processed in Australia; every answer sent to a member must be reviewed by a staff member before it is sent; and the Risk Committee must confirm the pilot meets its accuracy threshold before any wider launch [1].\n\nTwo of the three conditions appear to be satisfied. The pilot ran on an Australian-hosted model service and no member data left Australia during the pilot [2]. The organisation's AI use policy also requires that any AI-generated content sent to a member be reviewed and approved by a staff member first [3].\n\nThe outstanding condition is the accuracy threshold. The Risk Committee set the bar at 95% \u2014 the assistant must answer at least 95% of a test set of 500 real member enquiries correctly, as judged by senior staff [4]. The October 2026 pilot results show an accuracy of 93.4% (467 out of 500 correct), which falls short of that requirement [5]. Most errors involved recent changes to contribution caps [5]. Until accuracy improves to meet the threshold and the Risk Committee formally confirms it, the pilot cannot proceed to a wider launch.",
+  "citations": [
+    {
+      "doc_id": "board-minutes-2026-08",
+      "quote": "Approval is subject to three conditions. Member data must be stored and processed in Australia. Every answer sent to a member must be reviewed by a staff member before it is sent. The Risk Committee must confirm the pilot meets its accuracy threshold before any wider launch."
+    },
+    {
+      "doc_id": "pilot-results-2026-10",
+      "quote": "The pilot runs on an Australian-hosted model service. No member data left Australia during the pilot."
+    },
+    {
+      "doc_id": "ai-use-policy",
+      "quote": "Any AI-generated content sent to a member must be reviewed and approved by a staff member first."
+    },
+    {
+      "doc_id": "risk-committee-2026-09",
+      "quote": "The assistant must answer at least 95% of a test set of 500 real member enquiries correctly, as judged by senior staff."
+    },
+    {
+      "doc_id": "pilot-results-2026-10",
+      "quote": "Senior staff marked the assistant's draft answers to 500 member enquiries. 467 were correct, an accuracy of 93.4%. Most errors involved recent changes to contribution caps."
+    }
+  ],
+  "claims": [
+    {
+      "claim": "The member enquiry AI pilot is not yet ready for a wider launch.",
+      "citations": [
+        1,
+        5
+      ],
+      "supported": true,
+      "reason": "The board's approval is conditional on the Risk Committee confirming the accuracy threshold is met [1], and the pilot results fall short of the 95% threshold [5]."
+    },
+    {
+      "claim": "The board approved the pilot in August 2026 subject to three conditions: member data must be stored and processed in Australia; every answer sent to a member must be reviewed by a staff member before it is sent; and the Risk Committee must confirm the pilot meets its accuracy threshold before any wider launch.",
+      "citations": [
+        1
+      ],
+      "supported": true,
+      "reason": "Citation [1] directly states all three conditions."
+    },
+    {
+      "claim": "The pilot ran on an Australian-hosted model service and no member data left Australia during the pilot.",
+      "citations": [
+        2
+      ],
+      "supported": true,
+      "reason": "Citation [2] directly states both facts."
+    },
+    {
+      "claim": "The organisation's AI use policy requires that any AI-generated content sent to a member be reviewed and approved by a staff member first.",
+      "citations": [
+        3
+      ],
+      "supported": true,
+      "reason": "Citation [3] directly states this requirement."
+    },
+    {
+      "claim": "Two of the three conditions appear to be satisfied.",
+      "citations": [
+        2,
+        3
+      ],
+      "supported": true,
+      "reason": "The Australian data storage condition is satisfied per [2], and the staff review condition is satisfied per [3]. The third condition (accuracy threshold) is not met per [5]."
+    },
+    {
+      "claim": "The Risk Committee set the accuracy bar at 95% \u2014 the assistant must answer at least 95% of a test set of 500 real member enquiries correctly, as judged by senior staff.",
+      "citations": [
+        4
+      ],
+      "supported": true,
+      "reason": "Citation [4] directly states this threshold and methodology."
+    },
+    {
+      "claim": "The October 2026 pilot results show an accuracy of 93.4% (467 out of 500 correct), which falls short of the 95% requirement.",
+      "citations": [
+        5
+      ],
+      "supported": true,
+      "reason": "Citation [5] states 467 out of 500 were correct (93.4%), which is below the 95% threshold from [4]."
+    },
+    {
+      "claim": "Most errors involved recent changes to contribution caps.",
+      "citations": [
+        5
+      ],
+      "supported": true,
+      "reason": "Citation [5] directly states this."
+    },
+    {
+      "claim": "Until accuracy improves to meet the threshold and the Risk Committee formally confirms it, the pilot cannot proceed to a wider launch.",
+      "citations": [
+        1,
+        5
+      ],
+      "supported": true,
+      "reason": "Citation [1] states the Risk Committee must confirm the pilot meets its accuracy threshold before any wider launch, and [5] shows the threshold is not yet met."
+    }
+  ]
+}
